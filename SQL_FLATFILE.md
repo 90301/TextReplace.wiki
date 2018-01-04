@@ -10,7 +10,7 @@ tables - the database tables the variables are being pulled from (What is put in
 
 order - what to order by (simply what is put in the "Order By" clause)
 
-<SqlColumn>,<Flat File Length>,<Processor Instructions>... - The variables
+SqlColumn , Flat File Length , OPTIONAL Processor Instructions... - The variables
 
 ### Processor Instructions
 remove() - This removes whatever text is in the parenthesis (commas / dashes / you name it) 
