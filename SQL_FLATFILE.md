@@ -5,6 +5,7 @@ The Sql Flat File command uses a csv input with a few variables to create a fixe
 
 ### Variable Defines
 var - the text to replace
+sql_string_var - the text to replace in quotes
 
 tables - the database tables the variables are being pulled from (What is put in the "From" clause)
 
