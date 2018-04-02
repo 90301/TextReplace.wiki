@@ -1,4 +1,6 @@
+Use foreach replace instead:
 
+https://github.com/90301/TextReplace/wiki/Foreach-Replace
 
 To use the "List Replace" feature.
 
