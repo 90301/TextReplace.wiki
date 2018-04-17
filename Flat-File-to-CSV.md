@@ -1,11 +1,87 @@
-# Format
+# Format (v2)
+```
+Section blockstart
+[Field Name]=[Value]
 [Fieldname],[Field Size]
-
+Section blockend
+```
 Ex:
 ```
-Field1,5
-field2,7
-zip,7
+Section blockstart
+Record Type=1
+Record Type,1
+Priority Code,2
+Immediate Destination,10
+File ID(Immediate Origin),10
+File Creation Date,6
+File Creation Time,4
+File ID Modifier,1
+Record Size,3
+Blocking Factor,2
+Format Code,1
+Immediate Destination Name,23
+Immediate Origin Name,23
+Reference Code,8
+Section blockend
+
+Section blockstart
+Record Type=5
+Record Type,1
+Service Class Code,3
+Company Name,16
+Company Discretionary Data,20
+Company ID,10
+Standard Entry Class Code,3
+Company Entry Description,10
+Company Descriptive Date,6
+Effective Entry Date,6
+Settlement Date,3
+Originator Status Code,1
+Originating DFI Identification,8
+Batch Number,7
+Section blockend
+
+Section blockstart
+Record Type=6
+Record Type,1
+Transaction Code,2
+Receiving DFI Identification,8
+Check Digit,1
+DFI account number,17
+Amount,10
+Identification Number,15
+Receiving Company Name,22
+Discretionary Data,2
+Addenda record indicator,1
+Trace number,15
+Section blockend
+
+Section blockstart
+Record Type=8
+Record Type,1
+Service Class Code,3
+Entry/Addenda Count,6
+Entry Hash,10
+Total Debit Entry Dollar Amount,12
+Total Credit Entry Dollar Amount,12
+Company Identification,10
+Message Authentication Code,19
+Reserved Field,6
+Originating DFI Identification,8
+Batch Number,7
+Section blockend
+
+Section blockstart
+Record Type=9
+Record Type,1
+Batch Count,6
+Block Count,6
+Entry Addenda Count,8
+Entry Hash,10
+Total Debit Entry Dollar Amount,12
+Total Credit Entry Dollar Amount,12
+Reserved,39
+Section blockend
 ```
 
 # Tutorial
