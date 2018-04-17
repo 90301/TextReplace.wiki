@@ -2,7 +2,7 @@
 ```
 Section blockstart
 [Field Name]=[Value]
-[Fieldname],[Field Size]
+[Field Name],[Field Size]
 Section blockend
 ```
 Ex:
