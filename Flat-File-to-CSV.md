@@ -107,3 +107,4 @@ Section blockend
 
 # Grouping functionality
 The checkbox for "Grouping Sections" changes the output by putting all lines in the same group under one heading.
+![](https://user-images.githubusercontent.com/6025683/39008655-4cb45cb6-43d7-11e8-92bb-abd87eaf9981.png)
