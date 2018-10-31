@@ -27,3 +27,5 @@ GetGroup1Q1 = "GetGroup1Q1"
 foreach content blockend
 foreach varlist blockend
 ```
+
+To process, make sure you click "Cyberia Pre Process"
