@@ -32,4 +32,10 @@ accId="1" polID
 accId
 polID
 ```
-
+## PlusBase and ExtraPassNow
+```
+plusBase()
+// Adds original output and starts a new stream of processing
+extraPassNow()
+//Runs extra pass for all processed "Extra Pass" nodes.
+```
