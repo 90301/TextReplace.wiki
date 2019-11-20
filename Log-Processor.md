@@ -32,7 +32,7 @@ accId="1" polID
 accId
 polID
 ```
-## PlusBase and ExtraPassNow
+## Plus Base and Extra Pass Now
 ```
 plusBase()
 // Adds original output and starts a new stream of processing
