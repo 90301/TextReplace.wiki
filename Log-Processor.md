@@ -39,3 +39,39 @@ plusBase()
 extraPassNow()
 //Runs extra pass for all processed "Extra Pass" nodes.
 ```
+
+# Registers
+These hold text and are addressable. The list starts at 0 and goes from there. Useful for keeping text from multiple log files.
+
+```
+// Register Number , Overwrite (T/F)
+writeToRegister( 0, F)
+// Register Number
+readFromRegister(0)
+```
+read from register replaces current text with the registers text.
+
+# File Processing
+In general, you may want to load a directory, then process all files in that directory.
+
+`DirectoryLoad` will load all files in a directory (one file per line).
+
+if you further want to filter those files you can, but you must keep one file per line.
+
+`loadFiles` will then being processing files (saving the remaining instruction queue) and will load the first file in the list.
+
+`nextFile` moves on to the next file in the queue, useful for collecting data from multiple log files.
+
+`processFiles` saves the current output to the current file and moves to the next queue. Useful for bulk modification of files.
+```
+// Directory , load Sub Directories (T/F) , File Filter
+DirectoryLoad(C:\Users\Administrator\Desktop\Scripts\testdirectory,T,*.md)
+loadFiles()
+// ... Do Something ...
+//Don't save the file and load the next file:
+nextFile()
+//or
+//Save the file and load the next file
+processFiles()
+
+```
