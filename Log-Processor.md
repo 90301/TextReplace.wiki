@@ -1,4 +1,4 @@
-
+# Text Processing
 ## Inner Read
 Useful for getting text inside of characters.
 ```
@@ -32,13 +32,15 @@ accId="1" polID
 accId
 polID
 ```
-## Plus Base and Extra Pass Now
+
+# Extra Pass Nodes
+At this point, registers may be a better option.
 ```
-plusBase()
-// Adds original output and starts a new stream of processing
 extraPassNow()
 //Runs extra pass for all processed "Extra Pass" nodes.
 ```
+## plusBase
+Adds original output and starts a new stream of processing
 
 # Registers
 These hold text and are addressable. The list starts at 0 and goes from there. Useful for keeping text from multiple log files.
