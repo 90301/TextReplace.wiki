@@ -60,7 +60,7 @@ In general, you may want to load a directory, then process all files in that dir
 
 if you further want to filter those files you can, but you must keep one file per line.
 
-`loadFiles` will then being processing files (saving the remaining instruction queue) and will load the first file in the list.
+`loadFiles` will then begin processing files (saving the remaining instruction queue) and will load the first file in the list.
 
 `nextFile` moves on to the next file in the queue, useful for collecting data from multiple log files.
 
