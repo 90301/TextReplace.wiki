@@ -33,7 +33,38 @@ accId
 polID
 ```
 
-# Extra Pass Nodes
+## Line Instance Count
+Goes line by line counting the number of instances of given text then compares that to a given count, returns the line or the count of found text matching conditions.
+
+```
+LineInstanceCount( [ , 1 , > , count)
+//--- input
+Log[[[
+line2[[
+1
+2
+[[
+//--- output
+3
+2
+2
+```
+```
+LineInstanceCount( [ , 1 , > , line)
+//--- input
+Log[[[
+line2[[
+1
+2
+[[
+//--- output
+Log[[[
+line2[[
+[[
+
+```
+
+# Extra Pass Nodes (Deprecated)
 At this point, registers may be a better option.
 ```
 extraPassNow()
@@ -77,3 +108,7 @@ nextFile()
 processFiles()
 
 ```
+
+# Conditions
+
+
