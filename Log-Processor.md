@@ -111,4 +111,61 @@ processFiles()
 
 # Conditions
 
+# Foreach Replace
 
+## Conditional Foreach Replace
+
+```
+ConditionalForeachReplace Start
+Delimiter Start
+Delimiter End
+Parameters Start
+A
+Parameters End
+Conditionals Start
+AX
+A|Contains(X)|FOUND
+0|Contains(Log)|NOT
+NEXT
+Conditionals End
+Text Start
+A
+AX
+Text End
+ConditionalForeachReplace End
+```
+Annotated
+```
+ConditionalForeachReplace Start
+Delimiter Start <-- Use the default "line delimiter" (this only applies to lines being processed, not program code)
+Delimiter End
+Parameters Start
+A <-- The first word on the line is pulled in as Variable A (this is also position 0 in the list)
+Parameters End
+Conditionals Start
+AX <-- Conditional Variable Name
+A|Contains(X)|FOUND <-- Condition 1, if variable "A" contains "X" then AX="FOUND"
+0|Contains(Log)|NOT <-- Condition 2, if variable 0 contains "Log" then AX="NOT"
+NEXT <-- Indicate that all conditions for AX are complete, add this to this list of conditionals (The NEXT must be present)
+Conditionals End
+Text Start
+A <--Print the first variable
+AX <-- Print the conditional on the next line below it
+Text End
+ConditionalForeachReplace End
+```
+Input
+```
+Log
+Log3
+XYZ
+```
+Output
+```
+Log
+NOT
+Log3
+NOT
+XYZ
+FOUND
+```
